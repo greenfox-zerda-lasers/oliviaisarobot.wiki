@@ -23,10 +23,10 @@ The student, on their own, is able to:
 - Use async structures: https://github.com/greenfox-zerda-lasers/Actinolite-Exam-Machine/blob/master/exam-machine/src/app/login.service.ts
   - Writing functions that are taking and calling callbacks
   - Determining the calling order in nested callbacks
-  - Using timers
+  - Using timers https://github.com/oliviaisarobot/whist-scoreboard-project/blob/master/whist-app/src/app/games/simple/simpleboard/simpleboard.component.ts
 - Use git:
   - Commit, add, push, pull
-  - Resolving a simple merge conflict
+  - Resolving a simple merge conflict https://github.com/greenfox-zerda-lasers/Actinolite-Exam-Machine/pulls?q=is%3Apr+is%3Aclosed
   - Creating a pull request
 - Use the command line:
   - Traversing directories
