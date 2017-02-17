@@ -47,7 +47,7 @@ The student, on their own, is able to:
   - Dynamically create elements https://github.com/greenfox-zerda-lasers/Actinolite-Exam-Machine/blob/master/exam-machine/src/app/dashboard/mentor/result/result.component.html
   - Change attributes and properties on HTML elements using JavaScript
   - Initiate HTTP requests https://github.com/greenfox-zerda-lasers/Actinolite-Exam-Machine/blob/master/exam-machine/src/app/data.service.ts
-- Use build tools
+- Use build tools https://cli.angular.io/
 - Deploy application to hosting service https://data.heroku.com/datastore/2248550b-11ee-4aa4-a2a1-9d2f2cc5ed3b
 - Differentiate between backend and frontend functionality
 - Refactor code:
