@@ -1,26 +1,26 @@
 # Final exam requirements
 
 The student, on their own, is able to:
-- Follow indentation and coding styleguides in their code
-- Use and set up linters
-- Create variables, functions, objects in JavaScript based on a given specification
-- Use conditions and loops:
+- Follow indentation and coding styleguides in their code https://github.com/greenfox-zerda-lasers/Actinolite-Exam-Machine/blob/master/exam-machine/src/app/dashboard/mentor/result/result.component.ts
+- Use and set up linters https://github.com/greenfox-zerda-lasers/oliviaisarobot/blob/master/week-10/music-player/package.json
+- Create variables, functions, objects in JavaScript based on a given specification https://github.com/greenfox-zerda-lasers/Actinolite-Exam-Machine/blob/master/exam-machine/src/app/dashboard/mentor/result/result.component.ts
+- Use conditions and loops: https://github.com/greenfox-zerda-lasers/Actinolite-Exam-Machine/blob/master/exam-machine/src/app/dashboard/mentor/result/result.component.html
   - Filtering
   - Finding elements or index
   - Generating collections
   - Counting items in an object
 - Determine the output of a logical expression
-- Determine the output of an immediately invoked function expression
+- Determine the output of an immediately invoked function expression https://github.com/greenfox-zerda-lasers/oliviaisarobot/blob/master/week-10/music-player/client/scripts/playlists.js
 - Use higher order functions
 - Explain their own code
 - Initialize a node package
 - Install packages via a package manager
-- Write unit tests for functions and methods without mocking dependencies
-- Include and call 3rd party libraries in their code
+- Write unit tests for functions and methods without mocking dependencies https://github.com/greenfox-zerda-lasers/oliviaisarobot/blob/master/week-10/test/test.js
+- Include and call 3rd party libraries in their code https://github.com/greenfox-zerda-lasers/Actinolite-Exam-Machine/blob/master/exam-machine/angular-cli.json
   - Using libraries on the frontend
-  - Using libraries on the backend
+  - Using libraries on the backend https://gomix.com/#!/project/exam-machine-backend
 - Use frameworks and know its components and processes
-- Use async structures:
+- Use async structures: https://github.com/greenfox-zerda-lasers/Actinolite-Exam-Machine/blob/master/exam-machine/src/app/login.service.ts
   - Writing functions that are taking and calling callbacks
   - Determining the calling order in nested callbacks
   - Using timers
@@ -32,23 +32,23 @@ The student, on their own, is able to:
   - Traversing directories
   - Moving, copying, creating, deleting files
   - Passing command line arguments to commands
-- Use databases:
+- Use databases: https://gomix.com/#!/project/exam-machine-backend
   - Implement database calls with JavaScript
   - Write a simple SQL query for a single table:
     - Listing, Deleting, Updating, Creating rows with specific values
-- Write backend code:
+- Write backend code: https://gomix.com/#!/project/exam-machine-backend
   - Implement an HTTP endpoint
   - Set headers on HTTP responses
 - Explain REST concepts
-- Write frontend code:
+- Write frontend code: https://github.com/greenfox-zerda-lasers/Actinolite-Exam-Machine/blob/master/exam-machine/src/app/dashboard/mentor/mentor.component.html
   - Create layout in CSS and HTML based on a given specification
   - Select any HTML element using CSS selectors
   - Handle events
-  - Dynamically create elements
+  - Dynamically create elements https://github.com/greenfox-zerda-lasers/Actinolite-Exam-Machine/blob/master/exam-machine/src/app/dashboard/mentor/result/result.component.html
   - Change attributes and properties on HTML elements using JavaScript
-  - Initiate HTTP requests
+  - Initiate HTTP requests https://github.com/greenfox-zerda-lasers/Actinolite-Exam-Machine/blob/master/exam-machine/src/app/data.service.ts
 - Use build tools
-- Deploy application to hosting service
+- Deploy application to hosting service https://data.heroku.com/datastore/2248550b-11ee-4aa4-a2a1-9d2f2cc5ed3b
 - Differentiate between backend and frontend functionality
 - Refactor code:
   - Create meaningful names for functions and variables
